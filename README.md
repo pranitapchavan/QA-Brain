@@ -194,3 +194,4 @@ Each skill bundles its reference documentation internally:
 | `research` | `methodology.md`, `analysis-frameworks.md`, `prompt-templates.md` |
 
 Claude loads reference files on demand — only when the active task needs them — preserving context window space.
+# QA-Brain
